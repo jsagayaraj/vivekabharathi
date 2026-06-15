@@ -1,0 +1,4 @@
+services:
+  youtube_feed.service:
+    class: Drupal\youtube_feed\Service\YouTubeFeedService
+    arguments: ['@http_client']

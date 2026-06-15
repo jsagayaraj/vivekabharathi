@@ -1,0 +1,18 @@
+uuid: df8744da-928e-44cd-8c30-f4eab5db094c
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:menu_link_content:d79d871d-6adf-4bd5-83ba-9fb89fd1dd22'
+name: 'About us'
+type: about_us
+description: 'About us page'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

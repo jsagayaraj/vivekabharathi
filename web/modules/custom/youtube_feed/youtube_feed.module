@@ -1,0 +1,15 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+function youtube_feed_theme($existing, $type, $theme, $path) {
+  return [
+    'youtube_feed' => [
+      'variables' => [
+        'videos' => [],
+      ],
+      'template' => 'youtube-feed',
+    ],
+  ];
+}

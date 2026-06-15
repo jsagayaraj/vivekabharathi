@@ -1,0 +1,31 @@
+uuid: ab945b7b-bc27-4bcd-969f-6245cea192c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.contact
+  module:
+    - system
+    - webform
+  theme:
+    - vivekabharathi
+id: vivekabharathi_webform
+theme: vivekabharathi
+region: content
+weight: -5
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Contact us'
+  label_display: visible
+  provider: webform
+  webform_id: contact
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /home

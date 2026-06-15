@@ -1,0 +1,73 @@
+uuid: 72da90e7-6210-4427-93fa-a53a9631a50e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.upcomming_events.body
+    - field.field.node.upcomming_events.field_date_and_time
+    - field.field.node.upcomming_events.field_events_addrese
+    - field.field.node.upcomming_events.field_events_image
+    - image.style.thumbnail
+    - node.type.upcomming_events
+  module:
+    - address
+    - datetime
+    - image
+    - text
+id: node.upcomming_events.default
+targetEntityType: node
+bundle: upcomming_events
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 2
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_date_and_time:
+    type: datetime_default
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_events_addrese:
+    type: address_default
+    weight: 4
+    region: content
+    settings:
+      wrapper_type: fieldset
+    third_party_settings: {  }
+  field_events_image:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  path: true
+  promote: true
+  sticky: true
+  uid: true

@@ -1,0 +1,8 @@
+uuid: 488a9638-c662-421d-9bf5-79da4b2ceab4
+langcode: en
+status: true
+dependencies: {  }
+id: custom_date_time
+label: 'custom date & time'
+locked: false
+pattern: 'D, d/m/Y - h:m A'

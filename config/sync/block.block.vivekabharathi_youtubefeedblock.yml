@@ -1,0 +1,27 @@
+uuid: 8c292ade-ba85-4bde-bdb4-b5f2ab66545d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - youtube_feed
+  theme:
+    - vivekabharathi
+id: vivekabharathi_youtubefeedblock
+theme: vivekabharathi
+region: content
+weight: -6
+provider: null
+plugin: youtube_feed_block
+settings:
+  id: youtube_feed_block
+  label: 'WHAT WE DO'
+  label_display: visible
+  provider: youtube_feed
+  channel_id: UCRyY1qbWCKdGCFq87RK50iw
+  limit: '6'
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /home

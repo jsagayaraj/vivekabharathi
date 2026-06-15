@@ -1,0 +1,24 @@
+uuid: d465af09-c238-4077-9bb1-64d73d2a8455
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.vission_and_mission
+  module:
+    - text
+id: node.vission_and_mission.body
+field_name: body
+entity_type: node
+bundle: vission_and_mission
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

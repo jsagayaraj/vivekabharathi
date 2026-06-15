@@ -1,0 +1,30 @@
+uuid: ed2bb3a4-d915-47ac-aedd-d344269c9580
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.vission_and_mission.body
+    - node.type.vission_and_mission
+  module:
+    - text
+    - user
+id: node.vission_and_mission.teaser
+targetEntityType: node
+bundle: vission_and_mission
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

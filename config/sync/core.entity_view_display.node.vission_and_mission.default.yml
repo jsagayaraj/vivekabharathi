@@ -1,0 +1,24 @@
+uuid: 87402fd2-5a16-4ac8-99b7-2eba7e507f42
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.vission_and_mission.body
+    - node.type.vission_and_mission
+  module:
+    - text
+    - user
+id: node.vission_and_mission.default
+targetEntityType: node
+bundle: vission_and_mission
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  links: true

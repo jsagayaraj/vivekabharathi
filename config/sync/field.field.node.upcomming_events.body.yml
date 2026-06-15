@@ -1,0 +1,24 @@
+uuid: e9086683-0715-4c83-a68e-d4dcbf4ff41f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.upcomming_events
+  module:
+    - text
+id: node.upcomming_events.body
+field_name: body
+entity_type: node
+bundle: upcomming_events
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

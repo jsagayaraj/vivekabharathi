@@ -1,0 +1,5 @@
+name: YouTube Feed
+type: module
+description: Fetch latest videos from a YouTube channel RSS feed
+core_version_requirement: ^10
+package: Custom

@@ -1,0 +1,22 @@
+uuid: 959fee48-aa4b-4fc5-b1ae-187726615f22
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: d5CbPbJiu93pwqK6en-W5XojkhexBtgXNXK71xCTrxg
+id: vivekabharathi_breadcrumbs
+theme: vivekabharathi
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

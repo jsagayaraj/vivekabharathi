@@ -1,0 +1,20 @@
+uuid: 7d7f3f46-1b2f-471e-a62c-1676dafacfdd
+langcode: en
+status: false
+dependencies:
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: '-KU31-L20aTdJttXiatLpL3qTcXkXlwM1uVACZkjm4c'
+id: vivekabharathi_page_title
+theme: vivekabharathi
+region: content
+weight: -3
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

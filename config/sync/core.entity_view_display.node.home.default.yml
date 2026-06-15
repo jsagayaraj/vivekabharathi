@@ -1,0 +1,33 @@
+uuid: f6051c80-0072-449e-9078-9ce940dc0543
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.home.field_body
+    - field.field.node.home.field_title
+    - node.type.home
+  module:
+    - text
+    - user
+id: node.home.default
+targetEntityType: node
+bundle: home
+mode: default
+content:
+  field_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  links: true

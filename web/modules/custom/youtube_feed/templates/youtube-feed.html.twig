@@ -1,0 +1,51 @@
+<section id="programes" class="youtube-section container-fluid pt-5">
+  <div class="container">
+    <div class="row youtube-grid">
+
+      {% for video in videos %}
+        <div class="col-md-4  mb-4">
+
+          <div class="youtube-card">
+
+            <!-- CLICK OPENS MODAL -->
+            <div class="youtube-thumb" data-video="{{ video.video_id }}">
+
+              <img src="{{ video.thumbnail }}" alt="{{ video.title }}">
+
+              <span class="play-icon">▶</span>
+
+            </div>
+
+            <div class="youtube-info">
+
+              <div class="youtube-title">
+                {{ video.title }}
+              </div>
+
+              <div class="youtube-date">
+                {{ video.published|date("M d, Y") }}
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      {% else %}
+        <p>No videos found.</p>
+      {% endfor %}
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL (ONLY ONCE) -->
+<div id="yt-modal" class="yt-modal">
+  <div class="yt-modal-content">
+
+    <span class="yt-close">&times;</span>
+
+    <iframe id="yt-frame" frameborder="0" allowfullscreen></iframe>
+
+  </div>
+</div>

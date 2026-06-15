@@ -1,0 +1,27 @@
+uuid: 13e60886-42ea-459d-8655-10a9b8fcf96a
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: BCAnXus8fTwScufDmZS4s9gRglEGDeVXBUf2nmGA9-E
+id: vivekabharathi_main_navigation
+theme: vivekabharathi
+region: nav_main
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: true
+visibility: {  }

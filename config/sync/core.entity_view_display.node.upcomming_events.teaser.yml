@@ -1,0 +1,36 @@
+uuid: 6b2cd3c4-c56d-4245-9408-41588cc1a8d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.upcomming_events.body
+    - field.field.node.upcomming_events.field_date_and_time
+    - field.field.node.upcomming_events.field_events_addrese
+    - field.field.node.upcomming_events.field_events_image
+    - node.type.upcomming_events
+  module:
+    - text
+    - user
+id: node.upcomming_events.teaser
+targetEntityType: node
+bundle: upcomming_events
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_date_and_time: true
+  field_events_addrese: true
+  field_events_image: true

@@ -1,0 +1,22 @@
+uuid: 80c4b6b2-779c-44a2-81db-c99ccd22009e
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: '--5FXcVZdthPe44jRLqyC9x2eEEUR8LVgveZrJSb7oc'
+id: vivekabharathi_powered_by_drupal
+theme: vivekabharathi
+region: header
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

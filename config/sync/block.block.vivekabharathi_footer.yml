@@ -1,0 +1,27 @@
+uuid: da4a255c-d5ef-4263-aea4-7254f4a1f8d8
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: eLG_pE89a3aAsg5S82jtY3mBXDX387Zea8f1lQyuRyE
+id: vivekabharathi_footer
+theme: vivekabharathi
+region: header
+weight: -6
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: Footer
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

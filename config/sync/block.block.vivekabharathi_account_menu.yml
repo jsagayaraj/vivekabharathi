@@ -1,0 +1,27 @@
+uuid: 02bc3f23-c59a-4306-bf85-f6f33367aa41
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: NCEZXYRLnw8SD5lwRCrYiyCLjX2WRYYJmmfG_Q-2sBY
+id: vivekabharathi_account_menu
+theme: vivekabharathi
+region: nav_additional
+weight: -7
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

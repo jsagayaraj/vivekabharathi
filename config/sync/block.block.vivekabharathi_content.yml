@@ -1,0 +1,22 @@
+uuid: 50cd1330-1d01-4c4d-82b5-9f1fc9b41ae4
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: ONTCVKgU8zw58SQYF04sVLgZFj-dmHvrBmigXXy_x6E
+id: vivekabharathi_content
+theme: vivekabharathi
+region: content
+weight: -9
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: 351b8f6a-fcf2-411b-aa86-590f891b31f4
+langcode: en
+status: false
+dependencies:
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: 6aUaZBvtIPgatiix9Jq99mvxzspJJOgPnakiWNKQyo8
+id: vivekabharathi_local_tasks
+theme: vivekabharathi
+region: content
+weight: -2
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

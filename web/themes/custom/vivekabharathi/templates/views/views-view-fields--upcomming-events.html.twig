@@ -1,0 +1,39 @@
+{#<div class="event-card">#}
+{#  <h2>{{ fields.title.content }}</h2>#}
+
+{#  <div class="event-date">#}
+{#    {{ fields.field_event_date.content }}#}
+{#  </div>#}
+
+{#  <div class="event-description">#}
+{#    {{ fields.body.content }}#}
+{#  </div>#}
+{#</div>#}
+
+
+
+{#<section  class="events container-fluid">#}
+{#  {% if title %}#}
+{#    <h2 {{ title_attributes }}>{{ title }}</h2>#}
+{#  {% endif %}#}
+{#    <div class="container mb-5">#}
+      <div class="card container border-0 shadow-sm mt-5">
+        <div class="row pt-3 pb-3">
+          <div class="col-md-4 d-flex justify-content-center align-items-center">
+            <div class="image-wrapper">
+              {{ fields.field_events_image.content }}
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h4 class="card-title text-primary">{{ fields.title.content }}</h4>
+              <div class="card-text">{{fields.body.content}}</div>
+              <p>{{fields.field_date_and_time.content}}</p>
+              <p>{{fields.field_events_addrese.content}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+{#    </div>#}
+
+{#</section>#}

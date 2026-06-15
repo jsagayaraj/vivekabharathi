@@ -1,0 +1,46 @@
+uuid: fc1dd9ef-2cd7-466f-a14a-d6ff80570780
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.about_us
+    - node.type.article
+    - node.type.home
+    - node.type.upcomming_events
+    - node.type.vission_and_mission
+    - taxonomy.vocabulary.tags
+  module:
+    - comment
+    - file
+    - node
+    - system
+    - taxonomy
+    - toolbar
+_core:
+  default_config_hash: e_wG1u7SrGaJbY2-Szgbgl-c8T3kdirU3uTNq2c_QJQ
+id: content_editor
+label: 'Content editor'
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access files overview'
+  - 'access toolbar'
+  - 'create terms in tags'
+  - 'create upcomming_events content'
+  - 'delete article revisions'
+  - 'delete own article content'
+  - 'delete own files'
+  - 'edit any about_us content'
+  - 'edit any home content'
+  - 'edit any upcomming_events content'
+  - 'edit any vission_and_mission content'
+  - 'edit own comments'
+  - 'edit own upcomming_events content'
+  - 'edit own vission_and_mission content'
+  - 'edit terms in tags'
+  - 'revert all revisions'
+  - 'view all revisions'
+  - 'view own unpublished content'
+  - 'view the administration theme'

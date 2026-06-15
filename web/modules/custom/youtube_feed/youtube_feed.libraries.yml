@@ -1,0 +1,9 @@
+youtube_feed:
+  css:
+    theme:
+      css/youtube-feed.css: {}
+  js:
+    js/youtube.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

@@ -1,0 +1,21 @@
+uuid: 7aeba86d-7e69-4f2b-9cf5-f2a787b57166
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date_and_time
+    - node.type.upcomming_events
+  module:
+    - datetime
+id: node.upcomming_events.field_date_and_time
+field_name: field_date_and_time
+entity_type: node
+bundle: upcomming_events
+label: 'Date and time'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

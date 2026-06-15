@@ -1,0 +1,29 @@
+<section  id="events" class="container-fluid bg-success-subtle  pt-5 pb-5">
+    {% if label %}
+    <h2 {{ title_attributes }}>{{ label }}</h2>
+    {% endif %}
+{% for item in view_items %}
+<div class="events container mb-5">
+<div class="card border-0 shadow-sm">
+  <div class="row pt-3 pb-3">
+     <div class="col-md-4 d-flex justify-content-center align-items-center">
+        <div class="image-wrapper">
+        {{ item.image }}
+        </div>
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h4 class="card-title text-primary">{{ item.title }}</h4>
+        <div class="card-text">{{item.body}}</div>
+        <p>{{item.date}}</p>
+        <p>{{item.address}}</p>
+        <p><a href="#contact" class ="btn btn-primary">JOIN WITH US</a></p>
+<p class="text-align-right"><a href="/events" type="button" >See all our events</a></p>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+{% endfor %}
+</section>

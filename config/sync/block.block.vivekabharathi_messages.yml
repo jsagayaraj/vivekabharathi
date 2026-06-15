@@ -1,0 +1,22 @@
+uuid: 024d4770-f604-4c85-929b-22c04c32225f
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: VuC0n53JM3sqrogrT-lr3oF46YDfSmw0OntKUKBdtI0
+id: vivekabharathi_messages
+theme: vivekabharathi
+region: content
+weight: -4
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }

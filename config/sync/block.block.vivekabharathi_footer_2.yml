@@ -1,0 +1,29 @@
+uuid: e00c28be-4707-42ec-8b22-de326bbf00aa
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - vivekabharathi
+id: vivekabharathi_footer_2
+theme: vivekabharathi
+region: footer
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: Footer
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/home\r\n/events"

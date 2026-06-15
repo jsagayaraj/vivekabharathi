@@ -1,0 +1,29 @@
+uuid: d439d76a-7f3e-4b4b-8b85-00e4c82a9554
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.upcomming_events
+  module:
+    - system
+    - views
+  theme:
+    - vivekabharathi
+id: vivekabharathi_views_block__upcomming_events_block_1
+theme: vivekabharathi
+region: content
+weight: -7
+provider: null
+plugin: 'views_block:upcomming_events-block_1'
+settings:
+  id: 'views_block:upcomming_events-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: '3'
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /home

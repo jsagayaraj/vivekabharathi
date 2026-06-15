@@ -1,0 +1,22 @@
+uuid: 54762b54-538e-4da7-b666-8bfeec3b2393
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - vivekabharathi
+_core:
+  default_config_hash: OGg0qWhxwBmIfX8IBDwzOSlQawiNyC8qaKwBCW7TFHQ
+id: vivekabharathi_help
+theme: vivekabharathi
+region: content
+weight: -1
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

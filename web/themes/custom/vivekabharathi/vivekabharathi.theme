@@ -1,0 +1,68 @@
+<?php
+
+/**
+ * @file
+ * Vivekabharathi theme file.
+ */
+
+function vivekabharathi_preprocess_block__views_block(array &$variables) {
+  $view = $variables['elements']['content']['#view'];
+
+  if (empty($view->result)) {
+    return;
+  }
+
+  // View machine name.
+  $view_id = $view->id();
+
+  // Display machine name.
+  $display_id = $view->current_display;
+
+  $items = [];
+
+  if ($view_id === 'vision_and_mission' && $display_id === 'block_1') {
+    foreach ($view->result as $index => $row) {
+      $items[] = [
+        'title' => $view->field['title']->advancedRender($row),
+        'summary' => $view->field['body']->advancedRender($row),
+      ];
+    }
+    $variables['view_items'] = $items;
+  }
+
+  if ($view_id === 'upcomming_events' && $display_id === 'block_1') {
+    foreach ($view->result as $index => $row) {
+      $items[] = [
+        'title' => $view->field['title']->advancedRender($row),
+        'body' => $view->field['body']->advancedRender($row),
+        'image' => $view->field['field_events_image']->advancedRender($row),
+        'date' => $view->field['field_date_and_time']->advancedRender($row),
+        'address'=> $view->field['field_events_addrese']->advancedRender($row),
+      ];
+    }
+    $variables['view_items'] = $items;
+  }
+ }
+
+
+/**
+ * Implements hook_suggestions_page_alter() to add classes to the search form.
+ */
+function vivekabharathi_suggestions_page_alter(array &$suggestions, array $variables){
+  if ($node = \Drupal::routeMatch()->getParameter('node')) {
+    $content_type = $node->bundle();
+    $nid = $node->id();
+    $suggestions[] = 'page__'.$content_type;
+    $suggestions[] = 'page__node__'.$nid;
+    //ksm($suggestions);
+  }
+}
+
+
+function vivekabharathi_preprocess_views_view(&$variables) {
+  $view = $variables['view'];
+
+  if ($view->id() === 'articles' && $view->current_display === 'page_1') {
+    $variables['custom_title'] = 'Featured Articles';
+  }
+}
